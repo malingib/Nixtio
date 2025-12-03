@@ -1,0 +1,7 @@
+{
+  "name": "Nixtio Support AI",
+  "description": "A flexible, omni-channel customer support agent with an admin dashboard and Gemini-powered conversational AI handling FAQs, flows, and human handover.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
